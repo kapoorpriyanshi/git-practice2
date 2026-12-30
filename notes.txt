@@ -3,6 +3,4 @@ aaj maine commit sekha
 adding the third line
 added the 4th line
 removed the last line
-changing this line 1
-adding something nonsense
-i dont know what it is
+added line 1
