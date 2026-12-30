@@ -5,3 +5,4 @@ added the 4th line
 removed the last line
 added line 1
 added line 2
+BUG
